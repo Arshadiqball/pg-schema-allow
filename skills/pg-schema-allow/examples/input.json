@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "app",
+    "audit",
+    "reporting"
+  ],
+  "used": [
+    "app",
+    "audit"
+  ]
+}
